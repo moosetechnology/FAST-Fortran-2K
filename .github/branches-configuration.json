@@ -1,0 +1,7 @@
+{
+  "master": {
+    "moose-version": "Moose-latest",
+    "image-name": "EsopeToF2k",
+    "release-tag": "continuous"
+  }
+}
